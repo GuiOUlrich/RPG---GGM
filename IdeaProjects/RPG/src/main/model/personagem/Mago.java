@@ -6,6 +6,11 @@ public class Mago extends Personagem {
     }
     @Override
     public void atacar(){
-        System.out.println(" lança fogo!");
+        System.out.println(nome + " lança fogo!");
+    }
+
+    @Override
+    public void habilidadeEspecial() {
+        System.out.println(nome + " some...");
     }
 }

@@ -17,7 +17,9 @@ public class Main {
 
         for (Personagem p : equipe) {
             p.atacar();
+            p.habilidadeEspecial();
         }
+        System.out.println(Personagem.total);
 
         //a primeira linha compila e a segunda da erro
     }

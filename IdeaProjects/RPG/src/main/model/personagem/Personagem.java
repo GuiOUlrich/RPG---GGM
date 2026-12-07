@@ -1,12 +1,8 @@
 package main.model.personagem;
 
-public class Personagem {
+public abstract class Personagem {
     protected String nome;
     protected int vida = 100;
-
-    public Personagem(String nome) {
-        this.nome = nome;
-    }
 
     public void receberDano(int dano) {
         vida = vida - dano;
@@ -30,5 +26,16 @@ public class Personagem {
 
     public void atacar(){
         System.out.println(this.nome + " ataca!");
+    }
+
+    public abstract void habilidadeEspecial();
+
+    public static int total = 0;
+    public final int id;
+
+    public Personagem (String nome){
+        this.nome = nome;
+        total = total + 1;
+        id = total;
     }
 }

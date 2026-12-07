@@ -9,4 +9,8 @@ public class Curandeira extends Personagem{
         super.atacar();
         System.out.println("...e cura!");
     }
+    @Override
+    public void habilidadeEspecial() {
+        System.out.println(nome + " conjura area de cura!");
+    }
 }
